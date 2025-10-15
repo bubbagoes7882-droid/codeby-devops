@@ -1,0 +1,70 @@
+Script started on 2025-10-16 00:11:29+03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="215" LINES="60"]
+                                                                                                                                                                                                                       ]0;kali@devops: ~/codeby-devops[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿devops[0m[34m[32m)-[[1m[32m[39m~/codeby-devops[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hjava -version[13D[36mj[36ma[36mv[36ma[39m [32m-[32mv[32me[32mr[32ms[32mi[32mo[32mn[39m[?1l>[?2004l
+zsh: exec format error: java
+                                                                                                                                                                                                                       ]0;kali@devops: ~/codeby-devops
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿devops[0m[34m[32m)-[[1m[32m[39m~/codeby-devops[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo update-alternatives --config java[38D[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36mu[36mp[36md[36ma[36mt[36me[36m-[36ma[36ml[36mt[36me[36mr[36mn[36ma[36mt[36mi[36mv[36me[36ms[39m [32m-[32m-[32mc[32mo[32mn[32mf[32mi[32mg[39m [1mj[1ma[1mv[1ma[0m[?1l>[?2004l[0mj[0ma[0mv[0ma
+[sudo] password for kali: 
+There are 2 choices for the alternative java (providing /usr/bin/java).
+
+  Selection    Path                                         Priority   Status
+------------------------------------------------------------
+* 0            /opt/jdk-25/bin/java                          1717      auto mode
+  1            /opt/jdk-25/bin/java                          1717      manual mode
+  2            /usr/lib/jvm/java-11-openjdk-amd64/bin/java   1111      manual mode
+
+Press <enter> to keep the current choice[*], or type selection number: 
+                                                                                                                                                                                                                       ]0;kali@devops: ~/codeby-devops
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿devops[0m[34m[32m)-[[1m[32m[39m~/codeby-devops[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo update-alternatives --config java[38D[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36mu[36mp[36md[36ma[36mt[36me[36m-[36ma[36ml[36mt[36me[36mr[36mn[36ma[36mt[36mi[36mv[36me[36ms[39m [32m-[32m-[32mc[32mo[32mn[32mf[32mi[32mg[39m [1mj[1ma[1mv[1ma[0m[?1l>[?2004l[0mj[0ma[0mv[0ma
+There are 2 choices for the alternative java (providing /usr/bin/java).
+
+  Selection    Path                                         Priority   Status
+------------------------------------------------------------
+* 0            /opt/jdk-25/bin/java                          1717      auto mode
+  1            /opt/jdk-25/bin/java                          1717      manual mode
+  2            /usr/lib/jvm/java-11-openjdk-amd64/bin/java   1111      manual mode
+
+Press <enter> to keep the current choice[*], or type selection number: 2
+update-alternatives: using /usr/lib/jvm/java-11-openjdk-amd64/bin/java to provide /usr/bin/java (java) in manual mode
+                                                                                                                                                                                                                       ]0;kali@devops: ~/codeby-devops
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿devops[0m[34m[32m)-[[1m[32m[39m~/codeby-devops[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hjava -version[13D[36mj[36ma[36mv[36ma[39m [32m-[32mv[32me[32mr[32ms[32mi[32mo[32mn[39m[?1l>[?2004l
+openjdk version "11.0.25-ea" 2024-10-15
+OpenJDK Runtime Environment (build 11.0.25-ea+5-post-Debian-1)
+OpenJDK 64-Bit Server VM (build 11.0.25-ea+5-post-Debian-1, mixed mode, sharing)
+                                                                                                                                                                                                                       ]0;kali@devops: ~/codeby-devops
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿devops[0m[34m[32m)-[[1m[32m[39m~/codeby-devops[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo update-alternatives --config java[38D[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36mu[36mp[36md[36ma[36mt[36me[36m-[36ma[36ml[36mt[36me[36mr[36mn[36ma[36mt[36mi[36mv[36me[36ms[39m [32m-[32m-[32mc[32mo[32mn[32mf[32mi[32mg[39m [1mj[1ma[1mv[1ma[0m[?1l>[?2004l[0mj[0ma[0mv[0ma
+There are 2 choices for the alternative java (providing /usr/bin/java).
+
+  Selection    Path                                         Priority   Status
+------------------------------------------------------------
+  0            /opt/jdk-25/bin/java                          1717      auto mode
+  1            /opt/jdk-25/bin/java                          1717      manual mode
+* 2            /usr/lib/jvm/java-11-openjdk-amd64/bin/java   1111      manual mode
+
+Press <enter> to keep the current choice[*], or type selection number: 1
+update-alternatives: using /opt/jdk-25/bin/java to provide /usr/bin/java (java) in manual mode
+                                                                                                                                                                                                                       ]0;kali@devops: ~/codeby-devops
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿devops[0m[34m[32m)-[[1m[32m[39m~/codeby-devops[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hjava -version[13D[36mj[36ma[36mv[36ma[39m [32m-[32mv[32me[32mr[32ms[32mi[32mo[32mn[39m[?1l>[?2004l
+zsh: exec format error: java
+                                                                                                                                                                                                                       ]0;kali@devops: ~/codeby-devops
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿devops[0m[34m[32m)-[[1m[32m[39m~/codeby-devops[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hjava -version[13D[36mj[36ma[36mv[36ma[39m [32m-[32mv[32me[32mr[32ms[32mi[32mo[32mn[39m[13D[36ms[36mu[36md[36mo[39m [32mu[32mp[32md[32ma[32mt[32me[32m-[32ma[39mlternatives --config java[38D[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36mu[36mp[36md[36ma[36mt[36me[36m-[36ma[36ml[36mt[36me[36mr[36mn[36ma[36mt[36mi[36mv[36me[36ms[39m [32m-[32m-[32mc[32mo[32mn[32mf[32mi[32mg[39m [1mj[1ma[1mv[1ma[0m[?1l>[?2004l[0mj[0ma[0mv[0ma
+There are 2 choices for the alternative java (providing /usr/bin/java).
+
+  Selection    Path                                         Priority   Status
+------------------------------------------------------------
+  0            /opt/jdk-25/bin/java                          1717      auto mode
+* 1            /opt/jdk-25/bin/java                          1717      manual mode
+  2            /usr/lib/jvm/java-11-openjdk-amd64/bin/java   1111      manual mode
+
+Press <enter> to keep the current choice[*], or type selection number: 1
+                                                                                                                                                                                                                       ]0;kali@devops: ~/codeby-devops
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿devops[0m[34m[32m)-[[1m[32m[39m~/codeby-devops[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004he[4me[24m[4me[24m[38;5;244mxit[39m[4me[39m[4mx[24m[24m[36me[24m[36mx[39m[36me[36mx[36mi[39m[39m[4me[39m[4mx[39m[4mi[24m[4mi[39m[4mt[24m[24m[36me[24m[36mx[24m[36mi[24m[36mt[39m[?1l>[?2004l
+
+Script done on 2025-10-16 00:15:47+03:00 [COMMAND_EXIT_CODE="0"]
